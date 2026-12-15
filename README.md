@@ -1,2 +1,15 @@
-# projet-stat-1a-groupe-4-
-Premiers pas dans GIT, creation d'un repo et initiation au TP "bien démarrer son projet"
+# Gagner au Loto 🍀 et remplir ma piscine de pièces d'or 🪙 
+
+## Présentation
+Analyser les résultats du Loto pour tenter de découvrir les combinaisons gagnantes !
+
+## Fonctionnalités
+- **Charger** : récupérer les données depuis S3
+- **Nettoyer** : apurer et préparer les données
+- **Analyser** : produire des statistiques et visualisations
+
+## Utilisation
+1. Cloner le dépôt Git.
+2. Ouvrir le projet dans RStudio.
+3. Exécuter `renv::restore()` pour installer les dépendances.
+4. Lancer les scripts d'analyse.
